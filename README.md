@@ -13,16 +13,17 @@
 
 # ^^ --0-- ^^
 FANDOMS !! ;; 
+(main focuses are marked with **BOLD**)
 - DIE OF DEATH
 - BAD THINGS
 - BLOCKTALES
 - LET HIM GO
-- PHIGHTING!
+- **PHIGHTING!**
 - TERMINATION PROTOCOL 
-- BFDI
-- GRACE
-- UNTITLED TAG GAME
-- SEWH
+- **BFDI**
+- **GRACE**
+- **UNTITLED TAG GAME**
+- **SEWH**
 - AND MORE THAT I CAN'T LIST!! 
 # ! × - ⊹ - × !
 DNI LIST // basic dni..
