@@ -17,19 +17,19 @@
 
 @ Mostly online 24/7, yeah. I'm a phone addict 💥
 
-# ^^ --0-- ^^
+# > --- [0] --- <
 FANDOMS !! ;; 
 (main focuses are marked with **BOLD**)
 - DIE OF DEATH
-- BAD THINGS
+- **99 SECONDS TO SURVIVE**
 - BLOCKTALES
-- LET HIM GO
 - **PHIGHTING!**
 - TERMINATION PROTOCOL 
 - **BFDI**
 - **GRACE**
 - **UNTITLED TAG GAME**
 - **SEWH**
+- **UNSTABLE UNIVERSE / MINECRAFT**
 - AND MORE THAT I CAN'T LIST!! 
 # ! × - ⊹ - × !
 DNI LIST // basic dni..
