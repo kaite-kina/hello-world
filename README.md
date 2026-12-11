@@ -1,4 +1,10 @@
-# Hello-World-
+
+> “ No way . The infamous chestplate is gone . “
+
+<img width="735" height="536" alt="7bf67506-d319-4a3b-bb4f-07fe3afbcb32" src="https://github.com/user-attachments/assets/97a6208d-3d56-4743-b418-503c362040ec" />
+
+
+# hello, world.
 `` READ ME !!
 
 @ my name is Kaitekina, or Kaite, or Char. I don't mind anyway. Call me whatever you want.
